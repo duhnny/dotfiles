@@ -387,7 +387,7 @@ hl.bind(mainMod .. '+ SHIFT + M', hl.dsp.window.move({ workspace = 'special:magi
 hl.bind(mainMod .. '+ SPACE',     hl.dsp.exec_cmd(menu));
 
 -- print
-hl.bind('PRINT',                  hl.dsp.exec_cmd('hyprshot -m window'));
+hl.bind('PRINT',                  hl.dsp.exec_cmd('hyprshot -m output -m active'));
 hl.bind(mainMod .. '+ SHIFT + S', hl.dsp.exec_cmd('hyprshot -m region'));
 
 -- Move focus with mainMod + arrow keys
